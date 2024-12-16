@@ -5,7 +5,7 @@ Here are some common Group Policy settings that are recommended:
 
 `Disable USB Drives` `Set Desktop Wallpaper` `Prevent Software Installation` `Set the password policies: Prevent Software Installation & Minimum password length` `Disable Control Panel Access` `Enable Windows Defender Antivirus` `Disable Command Prompt` `Disable Task Manager` `Force a lock screen image`
 
-### 1. Disable USB Drives
+**1. Disable USB Drives**
 * Path:  
   ```
   Computer Configuration\Administrative Templates\System\Removable Storage Access
@@ -15,7 +15,7 @@ Here are some common Group Policy settings that are recommended:
 
 ---
 
-### 2. Set a Custom Lock Screen
+**2. Set a Custom Lock Screen**
 * Path:  
   ```
   Computer Configuration\Administrative Templates\Control Panel\Personalization
@@ -25,7 +25,7 @@ Here are some common Group Policy settings that are recommended:
 
 ---
 
-### 3. Prevent Software Installation
+**3. Prevent Software Installation**
 * Path:  
   ```
   Computer Configuration\Administrative Templates\Windows Components\Windows Installer
@@ -35,7 +35,7 @@ Here are some common Group Policy settings that are recommended:
 
 ---
 
-### 4. Enforce Password Complexity
+**4. Enforce Password Complexity**
 * Path:  
   ```
   Computer Configuration\Windows Settings\Security Settings\Account Policies\Password Policy
@@ -45,7 +45,7 @@ Here are some common Group Policy settings that are recommended:
 
 ---
 
-### 5. Set Minimum Password Length
+**5. Set Minimum Password Length**
 * Path:  
   ```
   Computer Configuration\Windows Settings\Security Settings\Account Policies\Password Policy
@@ -55,7 +55,7 @@ Here are some common Group Policy settings that are recommended:
 
 ---
 
-### 6. Disable Control Panel Access
+**6. Disable Control Panel Access**
 * Path:  
   ```
   User Configuration\Administrative Templates\Control Panel
@@ -65,7 +65,7 @@ Here are some common Group Policy settings that are recommended:
 
 ---
 
-### 7. Enable Windows Defender Antivirus
+**7. Enable Windows Defender Antivirus**
 * Path:  
   ```
   Computer Configuration\Administrative Templates\Windows Components\Microsoft Defender Antivirus
@@ -75,7 +75,7 @@ Here are some common Group Policy settings that are recommended:
 
 ---
 
-### 8. Disable Command Prompt
+**8. Disable Command Prompt**
 * Path:  
   ```
   User Configuration\Administrative Templates\System
@@ -85,7 +85,7 @@ Here are some common Group Policy settings that are recommended:
 
 ---
 
-### 9. Set Desktop Wallpaper
+**9. Set Desktop Wallpaper**
 * Path:  
   ```
   User Configuration\Administrative Templates\Desktop\Desktop
@@ -103,7 +103,7 @@ Here are some common Group Policy settings that are recommended:
 > 
 > Additional Tips:
 >
-> Group Policies can enhance user productivity by pre-configuring settings and reducing decision fatigue.
+> Group Policies can enhance user productivity by pre-configuring settings.
 > 
 > Test policies in a staging environment before applying them domain-wide.
 > 
@@ -113,7 +113,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **1. Configure a Custom Start Menu Layout**
+**1. Configure a Custom Start Menu Layout**
 - **Path**:  
   ```
   User Configuration\Administrative Templates\Start Menu and Taskbar
@@ -123,7 +123,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **2. Speed Up Start Menu and Taskbar Responsiveness**
+**2. Speed Up Start Menu and Taskbar Responsiveness**
 - **Path**:  
   ```
   User Configuration\Administrative Templates\Start Menu and Taskbar
@@ -133,7 +133,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **3. Set a Default Printer**
+**3. Set a Default Printer**
 - **Path**:  
   ```
   User Configuration\Preferences\Control Panel Settings\Printers
@@ -143,7 +143,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **4. Show Only Specified Control Panel Items**
+**4. Show Only Specified Control Panel Items**
 - **Path**:  
   ```
   User Configuration\Administrative Templates\Control Panel
@@ -153,7 +153,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **5. Enable File Explorer Dark Mode**
+**5. Enable File Explorer Dark Mode**
 - **Path**:  
   ```
   User Configuration\Administrative Templates\Windows Components\File Explorer
@@ -163,7 +163,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **6. Map Network Drives Automatically**
+**6. Map Network Drives Automatically**
 - **Path**:  
   ```
   User Configuration\Preferences\Windows Settings\Drive Maps
@@ -173,7 +173,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **7. Remove Unnecessary Notifications**
+**7. Remove Unnecessary Notifications**
 - **Path**:  
   ```
   User Configuration\Administrative Templates\Start Menu and Taskbar
@@ -183,7 +183,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **8. Configure Power Settings**
+**8. Configure Power Settings**
 - **Path**:  
   ```
   Computer Configuration\Administrative Templates\System\Power Management
@@ -193,7 +193,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **9. Redirect Known Folders (Documents, Desktop, etc.)**
+**9. Redirect Known Folders (Documents, Desktop, etc.)**
 - **Path**:  
   ```
   User Configuration\Policies\Windows Settings\Folder Redirection
@@ -203,7 +203,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **10. Preload Key Applications**
+**10. Preload Key Applications**
 - **Path**:  
   ```
   User Configuration\Administrative Templates\System\Logon
@@ -213,7 +213,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **11. Enable Faster Logins by Disabling Unnecessary Services**
+**11. Enable Faster Logins by Disabling Unnecessary Services**
 - **Path**:  
   ```
   Computer Configuration\Administrative Templates\System\Group Policy
@@ -223,7 +223,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **12. Set Default Browser**
+**12. Set Default Browser**
 - **Path**:  
   ```
   Computer Configuration\Administrative Templates\Windows Components\File Explorer
@@ -233,7 +233,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **13. Show Recent Files in Quick Access**
+**13. Show Recent Files in Quick Access**
 - **Path**:  
   ```
   User Configuration\Administrative Templates\Windows Components\File Explorer
@@ -243,7 +243,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **14. Force Desktop Wallpaper**
+**14. Force Desktop Wallpaper**
 - **Path**:  
   ```
   User Configuration\Administrative Templates\Desktop\Desktop
@@ -253,7 +253,7 @@ Here are some of the best Group Policy Object (GPO) settings to enhance user exp
 
 ---
 
-### **15. Configure Windows Search**
+**15. Configure Windows Search**
 - **Path**:  
   ```
   User Configuration\Administrative Templates\Windows Components\Search
