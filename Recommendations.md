@@ -267,8 +267,8 @@ Let me know if you'd like additional settings or further refinements!
 
 # PowerShell scripts to implement: 
 
->>>Security Settings PowerShell
+🔗Security Settings PowerShell
 https://github.com/asktechsupport/help/blob/main/scripts/powershell/windows-gpo-repo/recommendations-page-scripts/recommended-security-gpo-settings.md
 
->>>User Experience PowerShell
+🔗User Experience PowerShell
 https://github.com/asktechsupport/help/blob/main/scripts/powershell/windows-gpo-repo/recommendations-page-scripts/recommended-user-experience-gpo-settings.md
